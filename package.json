@@ -1,0 +1,25 @@
+{
+  "name": "visit-counter-container",
+  "version": "1.0.0",
+  "description": "Application Node.js conteneurisée et déployée automatiquement sur Azure.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "docker",
+    "azure",
+    "github-actions"
+  ],
+  "author": "Mustapha El Mahdaoui",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
